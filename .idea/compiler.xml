@@ -13,6 +13,12 @@
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="payment-service" options="-parameters" />
+      <module name="payment-service.main" options="-parameters" />
+      <module name="payment-service.test" options="-parameters" />
+      <module name="service-discovery" options="-parameters" />
+      <module name="service-discovery.main" options="-parameters" />
+      <module name="service-discovery.test" options="-parameters" />
       <module name="ticket-service" options="-parameters" />
       <module name="ticket-service.main" options="-parameters" />
       <module name="ticket-service.test" options="-parameters" />
